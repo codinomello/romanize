@@ -1,0 +1,199 @@
+{
+  "id": "ar-buckwalter",
+  "name": "Arabic – Buckwalter",
+  "script": "Arabic",
+  "standard": "Buckwalter Arabic Transliteration",
+  "status": "stable",
+  "reversible": true,
+  "caseSensitive": true,
+  "rules": [
+    {
+      "from": "ء",
+      "to": "'"
+    },
+    {
+      "from": "آ",
+      "to": "|"
+    },
+    {
+      "from": "أ",
+      "to": ">"
+    },
+    {
+      "from": "ؤ",
+      "to": "&"
+    },
+    {
+      "from": "إ",
+      "to": "<"
+    },
+    {
+      "from": "ئ",
+      "to": "}"
+    },
+    {
+      "from": "ا",
+      "to": "A"
+    },
+    {
+      "from": "ب",
+      "to": "b"
+    },
+    {
+      "from": "ة",
+      "to": "p"
+    },
+    {
+      "from": "ت",
+      "to": "t"
+    },
+    {
+      "from": "ث",
+      "to": "v"
+    },
+    {
+      "from": "ج",
+      "to": "j"
+    },
+    {
+      "from": "ح",
+      "to": "H"
+    },
+    {
+      "from": "خ",
+      "to": "x"
+    },
+    {
+      "from": "د",
+      "to": "d"
+    },
+    {
+      "from": "ذ",
+      "to": "*"
+    },
+    {
+      "from": "ر",
+      "to": "r"
+    },
+    {
+      "from": "ز",
+      "to": "z"
+    },
+    {
+      "from": "س",
+      "to": "s"
+    },
+    {
+      "from": "ش",
+      "to": "$"
+    },
+    {
+      "from": "ص",
+      "to": "S"
+    },
+    {
+      "from": "ض",
+      "to": "D"
+    },
+    {
+      "from": "ط",
+      "to": "T"
+    },
+    {
+      "from": "ظ",
+      "to": "Z"
+    },
+    {
+      "from": "ع",
+      "to": "E"
+    },
+    {
+      "from": "غ",
+      "to": "g"
+    },
+    {
+      "from": "ـ",
+      "to": "_"
+    },
+    {
+      "from": "ف",
+      "to": "f"
+    },
+    {
+      "from": "ق",
+      "to": "q"
+    },
+    {
+      "from": "ك",
+      "to": "k"
+    },
+    {
+      "from": "ل",
+      "to": "l"
+    },
+    {
+      "from": "م",
+      "to": "m"
+    },
+    {
+      "from": "ن",
+      "to": "n"
+    },
+    {
+      "from": "ه",
+      "to": "h"
+    },
+    {
+      "from": "و",
+      "to": "w"
+    },
+    {
+      "from": "ى",
+      "to": "Y"
+    },
+    {
+      "from": "ي",
+      "to": "y"
+    },
+    {
+      "from": "ً",
+      "to": "F"
+    },
+    {
+      "from": "ٌ",
+      "to": "N"
+    },
+    {
+      "from": "ٍ",
+      "to": "K"
+    },
+    {
+      "from": "َ",
+      "to": "a"
+    },
+    {
+      "from": "ُ",
+      "to": "u"
+    },
+    {
+      "from": "ِ",
+      "to": "i"
+    },
+    {
+      "from": "ّ",
+      "to": "~"
+    },
+    {
+      "from": "ْ",
+      "to": "o"
+    },
+    {
+      "from": "ٰ",
+      "to": "`"
+    },
+    {
+      "from": "ٱ",
+      "to": "{"
+    }
+  ]
+}

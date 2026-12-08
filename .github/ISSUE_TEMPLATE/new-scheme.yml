@@ -1,0 +1,35 @@
+name: 📜 New scheme
+description: Propose a new transliteration standard
+labels: [scheme, help wanted]
+body:
+  - type: input
+    id: standard
+    attributes:
+      label: Standard
+      description: Official name and year (e.g. "BGN/PCGN 1947 Russian")
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Primary source
+      description: Link to the standard or official table
+    validations:
+      required: true
+  - type: dropdown
+    id: reversible
+    attributes:
+      label: Is it reversible (lossless)?
+      options: [Yes, No, Not sure]
+  - type: textarea
+    id: examples
+    attributes:
+      label: Example words
+      description: Input → expected output, ideally from the standard itself
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Can you help?
+      options:
+        - label: I can read this script and review the table
+        - label: I want to implement it myself

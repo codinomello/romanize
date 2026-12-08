@@ -1,0 +1,1242 @@
+{
+ "id": "ja-kunrei",
+ "name": "Japanese – Kunrei-shiki",
+ "script": "Japanese",
+ "standard": "Kunrei-shiki / ISO 3602 (kana only)",
+ "status": "draft",
+ "reversible": false,
+ "geminateAs": {},
+ "long": {
+  "a": "â",
+  "i": "î",
+  "u": "û",
+  "e": "ê",
+  "o": "ô"
+ },
+ "rules": [
+  {
+   "from": "あ",
+   "to": "",
+   "lengthen": true,
+   "after": "a"
+  },
+  {
+   "from": "い",
+   "to": "",
+   "lengthen": true,
+   "after": "i"
+  },
+  {
+   "from": "う",
+   "to": "",
+   "lengthen": true,
+   "after": "ou"
+  },
+  {
+   "from": "え",
+   "to": "",
+   "lengthen": true,
+   "after": "e"
+  },
+  {
+   "from": "お",
+   "to": "",
+   "lengthen": true,
+   "after": "o"
+  },
+  {
+   "from": "ー",
+   "to": "",
+   "lengthen": true,
+   "after": "aiueo"
+  },
+  {
+   "from": "ー",
+   "to": "-"
+  },
+  {
+   "from": "ん",
+   "to": "n'",
+   "next": "あいうえおやゆよアイウエオヤユヨ"
+  },
+  {
+   "from": "ん",
+   "to": "n"
+  },
+  {
+   "from": "ン",
+   "to": "n'",
+   "next": "あいうえおやゆよアイウエオヤユヨ"
+  },
+  {
+   "from": "ン",
+   "to": "n"
+  },
+  {
+   "from": "っ",
+   "to": "'",
+   "geminate": true
+  },
+  {
+   "from": "ッ",
+   "to": "'",
+   "geminate": true
+  },
+  {
+   "from": "きゃ",
+   "to": "kya"
+  },
+  {
+   "from": "キャ",
+   "to": "kya"
+  },
+  {
+   "from": "きゅ",
+   "to": "kyu"
+  },
+  {
+   "from": "キュ",
+   "to": "kyu"
+  },
+  {
+   "from": "きょ",
+   "to": "kyo"
+  },
+  {
+   "from": "キョ",
+   "to": "kyo"
+  },
+  {
+   "from": "ぎゃ",
+   "to": "gya"
+  },
+  {
+   "from": "ギャ",
+   "to": "gya"
+  },
+  {
+   "from": "ぎゅ",
+   "to": "gyu"
+  },
+  {
+   "from": "ギュ",
+   "to": "gyu"
+  },
+  {
+   "from": "ぎょ",
+   "to": "gyo"
+  },
+  {
+   "from": "ギョ",
+   "to": "gyo"
+  },
+  {
+   "from": "にゃ",
+   "to": "nya"
+  },
+  {
+   "from": "ニャ",
+   "to": "nya"
+  },
+  {
+   "from": "にゅ",
+   "to": "nyu"
+  },
+  {
+   "from": "ニュ",
+   "to": "nyu"
+  },
+  {
+   "from": "にょ",
+   "to": "nyo"
+  },
+  {
+   "from": "ニョ",
+   "to": "nyo"
+  },
+  {
+   "from": "ひゃ",
+   "to": "hya"
+  },
+  {
+   "from": "ヒャ",
+   "to": "hya"
+  },
+  {
+   "from": "ひゅ",
+   "to": "hyu"
+  },
+  {
+   "from": "ヒュ",
+   "to": "hyu"
+  },
+  {
+   "from": "ひょ",
+   "to": "hyo"
+  },
+  {
+   "from": "ヒョ",
+   "to": "hyo"
+  },
+  {
+   "from": "びゃ",
+   "to": "bya"
+  },
+  {
+   "from": "ビャ",
+   "to": "bya"
+  },
+  {
+   "from": "びゅ",
+   "to": "byu"
+  },
+  {
+   "from": "ビュ",
+   "to": "byu"
+  },
+  {
+   "from": "びょ",
+   "to": "byo"
+  },
+  {
+   "from": "ビョ",
+   "to": "byo"
+  },
+  {
+   "from": "ぴゃ",
+   "to": "pya"
+  },
+  {
+   "from": "ピャ",
+   "to": "pya"
+  },
+  {
+   "from": "ぴゅ",
+   "to": "pyu"
+  },
+  {
+   "from": "ピュ",
+   "to": "pyu"
+  },
+  {
+   "from": "ぴょ",
+   "to": "pyo"
+  },
+  {
+   "from": "ピョ",
+   "to": "pyo"
+  },
+  {
+   "from": "みゃ",
+   "to": "mya"
+  },
+  {
+   "from": "ミャ",
+   "to": "mya"
+  },
+  {
+   "from": "みゅ",
+   "to": "myu"
+  },
+  {
+   "from": "ミュ",
+   "to": "myu"
+  },
+  {
+   "from": "みょ",
+   "to": "myo"
+  },
+  {
+   "from": "ミョ",
+   "to": "myo"
+  },
+  {
+   "from": "りゃ",
+   "to": "rya"
+  },
+  {
+   "from": "リャ",
+   "to": "rya"
+  },
+  {
+   "from": "りゅ",
+   "to": "ryu"
+  },
+  {
+   "from": "リュ",
+   "to": "ryu"
+  },
+  {
+   "from": "りょ",
+   "to": "ryo"
+  },
+  {
+   "from": "リョ",
+   "to": "ryo"
+  },
+  {
+   "from": "しゃ",
+   "to": "sya"
+  },
+  {
+   "from": "シャ",
+   "to": "sya"
+  },
+  {
+   "from": "しゅ",
+   "to": "syu"
+  },
+  {
+   "from": "シュ",
+   "to": "syu"
+  },
+  {
+   "from": "しょ",
+   "to": "syo"
+  },
+  {
+   "from": "ショ",
+   "to": "syo"
+  },
+  {
+   "from": "ちゃ",
+   "to": "tya"
+  },
+  {
+   "from": "チャ",
+   "to": "tya"
+  },
+  {
+   "from": "ちゅ",
+   "to": "tyu"
+  },
+  {
+   "from": "チュ",
+   "to": "tyu"
+  },
+  {
+   "from": "ちょ",
+   "to": "tyo"
+  },
+  {
+   "from": "チョ",
+   "to": "tyo"
+  },
+  {
+   "from": "じゃ",
+   "to": "zya"
+  },
+  {
+   "from": "ジャ",
+   "to": "zya"
+  },
+  {
+   "from": "じゅ",
+   "to": "zyu"
+  },
+  {
+   "from": "ジュ",
+   "to": "zyu"
+  },
+  {
+   "from": "じょ",
+   "to": "zyo"
+  },
+  {
+   "from": "ジョ",
+   "to": "zyo"
+  },
+  {
+   "from": "ぢゃ",
+   "to": "zya"
+  },
+  {
+   "from": "ヂャ",
+   "to": "zya"
+  },
+  {
+   "from": "ぢゅ",
+   "to": "zyu"
+  },
+  {
+   "from": "ヂュ",
+   "to": "zyu"
+  },
+  {
+   "from": "ぢょ",
+   "to": "zyo"
+  },
+  {
+   "from": "ヂョ",
+   "to": "zyo"
+  },
+  {
+   "from": "ファ",
+   "to": "fa"
+  },
+  {
+   "from": "フィ",
+   "to": "fi"
+  },
+  {
+   "from": "フェ",
+   "to": "fe"
+  },
+  {
+   "from": "フォ",
+   "to": "fo"
+  },
+  {
+   "from": "フュ",
+   "to": "fyu"
+  },
+  {
+   "from": "ティ",
+   "to": "ti"
+  },
+  {
+   "from": "ディ",
+   "to": "di"
+  },
+  {
+   "from": "トゥ",
+   "to": "tu"
+  },
+  {
+   "from": "ドゥ",
+   "to": "du"
+  },
+  {
+   "from": "テュ",
+   "to": "tyu"
+  },
+  {
+   "from": "デュ",
+   "to": "dyu"
+  },
+  {
+   "from": "ウィ",
+   "to": "wi"
+  },
+  {
+   "from": "ウェ",
+   "to": "we"
+  },
+  {
+   "from": "ウォ",
+   "to": "wo"
+  },
+  {
+   "from": "ヴァ",
+   "to": "va"
+  },
+  {
+   "from": "ヴィ",
+   "to": "vi"
+  },
+  {
+   "from": "ヴェ",
+   "to": "ve"
+  },
+  {
+   "from": "ヴォ",
+   "to": "vo"
+  },
+  {
+   "from": "ヴュ",
+   "to": "vyu"
+  },
+  {
+   "from": "シェ",
+   "to": "sye"
+  },
+  {
+   "from": "ジェ",
+   "to": "zye"
+  },
+  {
+   "from": "チェ",
+   "to": "tye"
+  },
+  {
+   "from": "ツァ",
+   "to": "tua"
+  },
+  {
+   "from": "ツィ",
+   "to": "tui"
+  },
+  {
+   "from": "ツェ",
+   "to": "tue"
+  },
+  {
+   "from": "ツォ",
+   "to": "tuo"
+  },
+  {
+   "from": "イェ",
+   "to": "ye"
+  },
+  {
+   "from": "クァ",
+   "to": "kwa"
+  },
+  {
+   "from": "クィ",
+   "to": "kwi"
+  },
+  {
+   "from": "クェ",
+   "to": "kwe"
+  },
+  {
+   "from": "クォ",
+   "to": "kwo"
+  },
+  {
+   "from": "グァ",
+   "to": "gwa"
+  },
+  {
+   "from": "スィ",
+   "to": "si"
+  },
+  {
+   "from": "ズィ",
+   "to": "zi"
+  },
+  {
+   "from": "あ",
+   "to": "a"
+  },
+  {
+   "from": "ア",
+   "to": "a"
+  },
+  {
+   "from": "い",
+   "to": "i"
+  },
+  {
+   "from": "イ",
+   "to": "i"
+  },
+  {
+   "from": "う",
+   "to": "u"
+  },
+  {
+   "from": "ウ",
+   "to": "u"
+  },
+  {
+   "from": "え",
+   "to": "e"
+  },
+  {
+   "from": "エ",
+   "to": "e"
+  },
+  {
+   "from": "お",
+   "to": "o"
+  },
+  {
+   "from": "オ",
+   "to": "o"
+  },
+  {
+   "from": "か",
+   "to": "ka"
+  },
+  {
+   "from": "カ",
+   "to": "ka"
+  },
+  {
+   "from": "き",
+   "to": "ki"
+  },
+  {
+   "from": "キ",
+   "to": "ki"
+  },
+  {
+   "from": "く",
+   "to": "ku"
+  },
+  {
+   "from": "ク",
+   "to": "ku"
+  },
+  {
+   "from": "け",
+   "to": "ke"
+  },
+  {
+   "from": "ケ",
+   "to": "ke"
+  },
+  {
+   "from": "こ",
+   "to": "ko"
+  },
+  {
+   "from": "コ",
+   "to": "ko"
+  },
+  {
+   "from": "さ",
+   "to": "sa"
+  },
+  {
+   "from": "サ",
+   "to": "sa"
+  },
+  {
+   "from": "し",
+   "to": "si"
+  },
+  {
+   "from": "シ",
+   "to": "si"
+  },
+  {
+   "from": "す",
+   "to": "su"
+  },
+  {
+   "from": "ス",
+   "to": "su"
+  },
+  {
+   "from": "せ",
+   "to": "se"
+  },
+  {
+   "from": "セ",
+   "to": "se"
+  },
+  {
+   "from": "そ",
+   "to": "so"
+  },
+  {
+   "from": "ソ",
+   "to": "so"
+  },
+  {
+   "from": "た",
+   "to": "ta"
+  },
+  {
+   "from": "タ",
+   "to": "ta"
+  },
+  {
+   "from": "ち",
+   "to": "ti"
+  },
+  {
+   "from": "チ",
+   "to": "ti"
+  },
+  {
+   "from": "つ",
+   "to": "tu"
+  },
+  {
+   "from": "ツ",
+   "to": "tu"
+  },
+  {
+   "from": "て",
+   "to": "te"
+  },
+  {
+   "from": "テ",
+   "to": "te"
+  },
+  {
+   "from": "と",
+   "to": "to"
+  },
+  {
+   "from": "ト",
+   "to": "to"
+  },
+  {
+   "from": "な",
+   "to": "na"
+  },
+  {
+   "from": "ナ",
+   "to": "na"
+  },
+  {
+   "from": "に",
+   "to": "ni"
+  },
+  {
+   "from": "ニ",
+   "to": "ni"
+  },
+  {
+   "from": "ぬ",
+   "to": "nu"
+  },
+  {
+   "from": "ヌ",
+   "to": "nu"
+  },
+  {
+   "from": "ね",
+   "to": "ne"
+  },
+  {
+   "from": "ネ",
+   "to": "ne"
+  },
+  {
+   "from": "の",
+   "to": "no"
+  },
+  {
+   "from": "ノ",
+   "to": "no"
+  },
+  {
+   "from": "は",
+   "to": "ha"
+  },
+  {
+   "from": "ハ",
+   "to": "ha"
+  },
+  {
+   "from": "ひ",
+   "to": "hi"
+  },
+  {
+   "from": "ヒ",
+   "to": "hi"
+  },
+  {
+   "from": "ふ",
+   "to": "hu"
+  },
+  {
+   "from": "フ",
+   "to": "hu"
+  },
+  {
+   "from": "へ",
+   "to": "he"
+  },
+  {
+   "from": "ヘ",
+   "to": "he"
+  },
+  {
+   "from": "ほ",
+   "to": "ho"
+  },
+  {
+   "from": "ホ",
+   "to": "ho"
+  },
+  {
+   "from": "ま",
+   "to": "ma"
+  },
+  {
+   "from": "マ",
+   "to": "ma"
+  },
+  {
+   "from": "み",
+   "to": "mi"
+  },
+  {
+   "from": "ミ",
+   "to": "mi"
+  },
+  {
+   "from": "む",
+   "to": "mu"
+  },
+  {
+   "from": "ム",
+   "to": "mu"
+  },
+  {
+   "from": "め",
+   "to": "me"
+  },
+  {
+   "from": "メ",
+   "to": "me"
+  },
+  {
+   "from": "も",
+   "to": "mo"
+  },
+  {
+   "from": "モ",
+   "to": "mo"
+  },
+  {
+   "from": "や",
+   "to": "ya"
+  },
+  {
+   "from": "ヤ",
+   "to": "ya"
+  },
+  {
+   "from": "ゆ",
+   "to": "yu"
+  },
+  {
+   "from": "ユ",
+   "to": "yu"
+  },
+  {
+   "from": "よ",
+   "to": "yo"
+  },
+  {
+   "from": "ヨ",
+   "to": "yo"
+  },
+  {
+   "from": "ら",
+   "to": "ra"
+  },
+  {
+   "from": "ラ",
+   "to": "ra"
+  },
+  {
+   "from": "り",
+   "to": "ri"
+  },
+  {
+   "from": "リ",
+   "to": "ri"
+  },
+  {
+   "from": "る",
+   "to": "ru"
+  },
+  {
+   "from": "ル",
+   "to": "ru"
+  },
+  {
+   "from": "れ",
+   "to": "re"
+  },
+  {
+   "from": "レ",
+   "to": "re"
+  },
+  {
+   "from": "ろ",
+   "to": "ro"
+  },
+  {
+   "from": "ロ",
+   "to": "ro"
+  },
+  {
+   "from": "わ",
+   "to": "wa"
+  },
+  {
+   "from": "ワ",
+   "to": "wa"
+  },
+  {
+   "from": "ゐ",
+   "to": "i"
+  },
+  {
+   "from": "ヰ",
+   "to": "i"
+  },
+  {
+   "from": "ゑ",
+   "to": "e"
+  },
+  {
+   "from": "ヱ",
+   "to": "e"
+  },
+  {
+   "from": "を",
+   "to": "o"
+  },
+  {
+   "from": "ヲ",
+   "to": "o"
+  },
+  {
+   "from": "が",
+   "to": "ga"
+  },
+  {
+   "from": "ガ",
+   "to": "ga"
+  },
+  {
+   "from": "ぎ",
+   "to": "gi"
+  },
+  {
+   "from": "ギ",
+   "to": "gi"
+  },
+  {
+   "from": "ぐ",
+   "to": "gu"
+  },
+  {
+   "from": "グ",
+   "to": "gu"
+  },
+  {
+   "from": "げ",
+   "to": "ge"
+  },
+  {
+   "from": "ゲ",
+   "to": "ge"
+  },
+  {
+   "from": "ご",
+   "to": "go"
+  },
+  {
+   "from": "ゴ",
+   "to": "go"
+  },
+  {
+   "from": "ざ",
+   "to": "za"
+  },
+  {
+   "from": "ザ",
+   "to": "za"
+  },
+  {
+   "from": "じ",
+   "to": "zi"
+  },
+  {
+   "from": "ジ",
+   "to": "zi"
+  },
+  {
+   "from": "ず",
+   "to": "zu"
+  },
+  {
+   "from": "ズ",
+   "to": "zu"
+  },
+  {
+   "from": "ぜ",
+   "to": "ze"
+  },
+  {
+   "from": "ゼ",
+   "to": "ze"
+  },
+  {
+   "from": "ぞ",
+   "to": "zo"
+  },
+  {
+   "from": "ゾ",
+   "to": "zo"
+  },
+  {
+   "from": "だ",
+   "to": "da"
+  },
+  {
+   "from": "ダ",
+   "to": "da"
+  },
+  {
+   "from": "ぢ",
+   "to": "zi"
+  },
+  {
+   "from": "ヂ",
+   "to": "zi"
+  },
+  {
+   "from": "づ",
+   "to": "zu"
+  },
+  {
+   "from": "ヅ",
+   "to": "zu"
+  },
+  {
+   "from": "で",
+   "to": "de"
+  },
+  {
+   "from": "デ",
+   "to": "de"
+  },
+  {
+   "from": "ど",
+   "to": "do"
+  },
+  {
+   "from": "ド",
+   "to": "do"
+  },
+  {
+   "from": "ば",
+   "to": "ba"
+  },
+  {
+   "from": "バ",
+   "to": "ba"
+  },
+  {
+   "from": "び",
+   "to": "bi"
+  },
+  {
+   "from": "ビ",
+   "to": "bi"
+  },
+  {
+   "from": "ぶ",
+   "to": "bu"
+  },
+  {
+   "from": "ブ",
+   "to": "bu"
+  },
+  {
+   "from": "べ",
+   "to": "be"
+  },
+  {
+   "from": "ベ",
+   "to": "be"
+  },
+  {
+   "from": "ぼ",
+   "to": "bo"
+  },
+  {
+   "from": "ボ",
+   "to": "bo"
+  },
+  {
+   "from": "ぱ",
+   "to": "pa"
+  },
+  {
+   "from": "パ",
+   "to": "pa"
+  },
+  {
+   "from": "ぴ",
+   "to": "pi"
+  },
+  {
+   "from": "ピ",
+   "to": "pi"
+  },
+  {
+   "from": "ぷ",
+   "to": "pu"
+  },
+  {
+   "from": "プ",
+   "to": "pu"
+  },
+  {
+   "from": "ぺ",
+   "to": "pe"
+  },
+  {
+   "from": "ペ",
+   "to": "pe"
+  },
+  {
+   "from": "ぽ",
+   "to": "po"
+  },
+  {
+   "from": "ポ",
+   "to": "po"
+  },
+  {
+   "from": "ゔ",
+   "to": "vu"
+  },
+  {
+   "from": "ヴ",
+   "to": "vu"
+  },
+  {
+   "from": "ぁ",
+   "to": "a"
+  },
+  {
+   "from": "ァ",
+   "to": "a"
+  },
+  {
+   "from": "ぃ",
+   "to": "i"
+  },
+  {
+   "from": "ィ",
+   "to": "i"
+  },
+  {
+   "from": "ぅ",
+   "to": "u"
+  },
+  {
+   "from": "ゥ",
+   "to": "u"
+  },
+  {
+   "from": "ぇ",
+   "to": "e"
+  },
+  {
+   "from": "ェ",
+   "to": "e"
+  },
+  {
+   "from": "ぉ",
+   "to": "o"
+  },
+  {
+   "from": "ォ",
+   "to": "o"
+  },
+  {
+   "from": "ゃ",
+   "to": "ya"
+  },
+  {
+   "from": "ャ",
+   "to": "ya"
+  },
+  {
+   "from": "ゅ",
+   "to": "yu"
+  },
+  {
+   "from": "ュ",
+   "to": "yu"
+  },
+  {
+   "from": "ょ",
+   "to": "yo"
+  },
+  {
+   "from": "ョ",
+   "to": "yo"
+  },
+  {
+   "from": "ゎ",
+   "to": "wa"
+  },
+  {
+   "from": "ヮ",
+   "to": "wa"
+  },
+  {
+   "from": "ヵ",
+   "to": "ka"
+  },
+  {
+   "from": "ヶ",
+   "to": "ke"
+  },
+  {
+   "from": "、",
+   "to": ",",
+   "pos": "final"
+  },
+  {
+   "from": "、",
+   "to": ", "
+  },
+  {
+   "from": "。",
+   "to": ".",
+   "pos": "final"
+  },
+  {
+   "from": "。",
+   "to": ". "
+  },
+  {
+   "from": "？",
+   "to": "?",
+   "pos": "final"
+  },
+  {
+   "from": "？",
+   "to": "? "
+  },
+  {
+   "from": "！",
+   "to": "!",
+   "pos": "final"
+  },
+  {
+   "from": "！",
+   "to": "! "
+  },
+  {
+   "from": "「",
+   "to": "\""
+  },
+  {
+   "from": "」",
+   "to": "\""
+  },
+  {
+   "from": "『",
+   "to": "\""
+  },
+  {
+   "from": "』",
+   "to": "\""
+  },
+  {
+   "from": "～",
+   "to": "~"
+  },
+  {
+   "from": "　",
+   "to": " "
+  },
+  {
+   "from": "（",
+   "to": "("
+  },
+  {
+   "from": "）",
+   "to": ")"
+  }
+ ]
+}

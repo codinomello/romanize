@@ -1,0 +1,9 @@
+{
+ "id": "zh-pinyin-numeric",
+ "name": "Chinese – Pinyin with tone numbers",
+ "script": "Han",
+ "standard": "Hanyu Pinyin, tone numbers (neutral = 5, ü = v)",
+ "status": "draft",
+ "base": "zh-pinyin",
+ "convert": "pinyin-numeric"
+}

@@ -1,0 +1,9 @@
+{
+ "id": "zh-pinyin-ascii",
+ "name": "Chinese – Pinyin, ASCII without tones",
+ "script": "Han",
+ "standard": "Hanyu Pinyin, toneless ASCII (ü = v)",
+ "status": "draft",
+ "base": "zh-pinyin",
+ "convert": "pinyin-ascii"
+}
