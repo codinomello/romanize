@@ -25,12 +25,12 @@ func ExampleTransliterator_Reverse() {
 }
 
 func ExampleTransliterator_Explain() {
-	for _, s := range romanize.MustGet("el-elot743").Explain("μπαμπά") {
+	for _, s := range romanize.MustGet("ja-hepburn").Explain("ありがとう") {
 		fmt.Printf("%s → %s  (%s)\n", s.Source, s.Output, s.Rule)
 	}
 	// Output:
-	// μπ → b  (μπ → b [initial])
-	// α → a  (α → a)
-	// μπ → mp  (μπ → mp)
-	// ά → a  (α → a)
+	// あ → a  (あ → a)
+	// り → ri  (り → ri)
+	// が → ga  (が → ga)
+	// とう → tō  (と → to + う → lengthen previous vowel)
 }

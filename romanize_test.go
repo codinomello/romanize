@@ -167,7 +167,7 @@ func FuzzTransliterate(f *testing.F) {
 	for _, s := range []string{"", "Москва", "Αθήνα", "كتاب", "a\xffb", "ΜΠΜΠ"} {
 		f.Add(s)
 	}
-	f.Fuzz(func(t *testing.T, s string) {
+	f.Fuzz(func(_ *testing.T, s string) {
 		for _, info := range romanize.Schemes() {
 			tr := romanize.MustGet(info.ID)
 			_ = tr.Transliterate(s) // must never panic

@@ -1,30 +1,33 @@
 # Romanize
 
 [![CI](https://github.com/codinomello/romanize/actions/workflows/ci.yml/badge.svg)](https://github.com/codinomello/romanize/actions/workflows/ci.yml)
+[![Go Reference](https://pkg.go.dev/badge/github.com/codinomello/romanize.svg)](https://pkg.go.dev/github.com/codinomello/romanize)
+[![Go Version](https://img.shields.io/github/go-mod/go-version/codinomello/romanize)](https://go.dev/dl/)
+[![License](https://img.shields.io/github/license/codinomello/romanize)](LICENSE)
 
-A Go library and CLI for transliterating text between writing systems. It includes schemes for Cyrillic, Greek, Arabic, Japanese, and Chinese.
+A Go library and command-line tool for transliterating text between writing systems. Romanize includes schemes for Cyrillic, Greek, Arabic, Japanese, and Chinese.
 
-Romanize transliterates text; it does not translate its meaning. Characters without a matching rule are preserved.
+It transliterates text; it does not translate meaning. Characters without a matching rule pass through unchanged.
 
 ## Requirements
 
-- Go 1.27.4 or later.
+Go 1.27 or later.
 
-## Installation
+## Install
 
-To use the library:
+Install the library:
 
 ```sh
 go get github.com/codinomello/romanize
 ```
 
-To install the CLI:
+Install the CLI:
 
 ```sh
 go install github.com/codinomello/romanize/cmd/romanize@latest
 ```
 
-## Go library
+## Use the library
 
 ```go
 package main
@@ -46,7 +49,7 @@ func main() {
 }
 ```
 
-`Get` returns an error if the scheme is unknown. Use `MustGet` if you want an unknown scheme to cause a panic:
+`Get` returns an error for an unknown scheme. `MustGet` is convenient when the scheme is known:
 
 ```go
 t := romanize.MustGet("ar-buckwalter")
@@ -59,27 +62,33 @@ fmt.Println(back.Transliterate("ktAb"))
 // كتاب
 ```
 
-To see how the transliteration was produced, use `Explain`:
+`Auto` detects the writing system and uses an available scheme:
 
 ```go
-t := romanize.MustGet("el-elot743")
-for _, step := range t.Explain("Αθήνα") {
-	fmt.Printf("%s → %s (%s)\n", step.Source, step.Output, step.Rule)
-}
+fmt.Println(romanize.Auto("Αθήνα"))
+// Athina
 ```
 
-`Auto` detects the writing system and selects an available scheme:
+## Inspect a transliteration
+
+`Explain` shows which rule produced each output. For example, Japanese Hepburn transliteration combines `と` and `う` into the long vowel `ō`:
 
 ```go
-fmt.Println(romanize.Auto("Москва"))
-// Moskva
+func ExampleTransliterator_Explain() {
+	for _, s := range romanize.MustGet("ja-hepburn").Explain("ありがとう") {
+		fmt.Printf("%s → %s  (%s)\n", s.Source, s.Output, s.Rule)
+	}
+	// Output:
+	// あ → a  (あ → a)
+	// り → ri  (り → ri)
+	// が → ga  (が → ga)
+	// とう → tō  (と → to + う → lengthen previous vowel)
+}
 ```
 
 ## Chinese
 
-Chinese schemes are in a separate `zh` package. Programs that do not use the Chinese dictionary do not need to load it.
-
-Import the package to register its schemes:
+Chinese schemes are provided by the optional `zh` package. Import it to register the Pinyin schemes:
 
 ```go
 import (
@@ -98,13 +107,13 @@ func main() {
 
 Available Chinese schemes:
 
-- `zh-pinyin`: Pinyin with tone marks.
-- `zh-pinyin-numeric`: Pinyin with tone numbers.
-- `zh-pinyin-ascii`: Pinyin without tone marks.
+- `zh-pinyin`: tone marks.
+- `zh-pinyin-numeric`: tone numbers.
+- `zh-pinyin-ascii`: plain ASCII.
 
 ## CLI
 
-The CLI detects the writing system automatically or accepts a specific scheme:
+The CLI detects the writing system automatically or accepts a scheme ID:
 
 ```sh
 romanize "Αθήνα"
@@ -116,7 +125,7 @@ romanize -s ru-iso9 "Москва"
 romanize -s ar-buckwalter -r "ktAb"
 # كتاب
 
-romanize -explain -s el-elot743 "μπαμπάς"
+romanize -explain -s ja-hepburn "ありがとう"
 romanize -list
 ```
 
@@ -128,36 +137,40 @@ echo "Москва" | romanize
 
 Options:
 
-- `-s`: select a scheme ID.
-- `-r`: reverse a transliteration; requires a reversible scheme.
-- `-explain`: show the rules that were applied.
+- `-s`: select a scheme.
+- `-r`: reverse a transliteration when the scheme is reversible.
+- `-explain`: show the rules applied.
 - `-list`: list available schemes.
 
 ## Schemes
 
-See [`docs/SCHEMES.md`](docs/SCHEMES.md) for the available schemes and their review status. A `draft` scheme still needs review; check the documentation before relying on it for work that requires a fully audited standard mapping.
+| Scheme | Writing system | Standard | Status |
+|---|---|---|---|
+| `ru-iso9` | Cyrillic | ISO 9:1995 | Stable |
+| `ar-buckwalter` | Arabic | Buckwalter | Stable |
+| `el-elot743` | Greek | ELOT 743 | Draft |
+| `ja-hepburn` | Japanese kana | Modified Hepburn | Draft |
+| `ja-kunrei` | Japanese kana | Kunrei-shiki | Draft |
+| `zh-pinyin` | Chinese | Hanyu Pinyin | Draft |
+| `zh-pinyin-numeric` | Chinese | Pinyin with tone numbers | Draft |
+| `zh-pinyin-ascii` | Chinese | Pinyin without tone marks | Draft |
+
+See [`docs/SCHEMES.md`](docs/SCHEMES.md) for notes and review status.
 
 ## Development
 
 ```sh
 go test ./...
 go vet ./...
+golangci-lint run
 ```
 
-The Makefile also provides:
-
-```sh
-make test
-make lint
-make check
-```
-
-To add or review a scheme, see [`docs/ADDING_A_SCHEME.md`](docs/ADDING_A_SCHEME.md). Sources and data licenses are listed in [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
+To add a scheme, see [`docs/ADDING_A_SCHEME.md`](docs/ADDING_A_SCHEME.md). Data sources and licenses are listed in [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
 
 ## Contributing and security
 
-Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before submitting changes. To report a vulnerability, follow the instructions in [`SECURITY.md`](SECURITY.md).
+See [`CONTRIBUTING.md`](CONTRIBUTING.md) for contribution guidelines. For vulnerability reports, follow [`SECURITY.md`](SECURITY.md).
 
 ## License
 
-This project is licensed under the MIT License. See [`LICENSE`](LICENSE).
+MIT. See [`LICENSE`](LICENSE).
