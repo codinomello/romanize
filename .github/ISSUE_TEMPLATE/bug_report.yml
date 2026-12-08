@@ -1,34 +1,45 @@
-name: 🐛 Wrong output / bug
-description: A transliteration is wrong or something crashes
-labels: [bug]
+name: "🐛 Wrong output / bug"
+description: "Report incorrect transliteration or a crash."
+title: "[Bug]: "
+labels:
+  - bug
+
 body:
   - type: input
     id: scheme
     attributes:
       label: Scheme ID
-      placeholder: ru-iso9
+      placeholder: "ru-iso9"
     validations:
       required: true
-  - type: input
-    id: input
+
+  - type: textarea
+    id: source_text
     attributes:
-      label: Input
+      label: Input text
+      placeholder: "Text you tried to transliterate"
     validations:
       required: true
-  - type: input
+
+  - type: textarea
     id: got
     attributes:
-      label: Output you got
+      label: Output or error
+      description: "Paste the output you got, or the error message if the program crashed."
     validations:
-      required: true
-  - type: input
+      required: false
+
+  - type: textarea
     id: expected
     attributes:
-      label: Output you expected
+      label: Expected output
     validations:
-      required: true
+      required: false
+
   - type: textarea
     id: reference
     attributes:
       label: Reference
-      description: Section/page of the standard, or an authoritative table, supporting the expected output
+      description: "Link or page from the standard supporting the expected output, if available."
+    validations:
+      required: false

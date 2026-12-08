@@ -41,6 +41,9 @@ func main() {
 		for sc.Scan() {
 			lines = append(lines, sc.Text())
 		}
+		if err := sc.Err(); err != nil {
+			return
+		}
 	}
 
 	for _, line := range lines {

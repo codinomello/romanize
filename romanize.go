@@ -95,11 +95,10 @@ type source struct {
 }
 
 var (
-	mu         sync.Mutex
-	sources    = map[string]source{}
-	parsed     = map[string]*Scheme{}
-	compiled   = map[string]*Transliterator{}
-	converters = map[string]func(string) string{}
+	mu       sync.Mutex
+	sources  = map[string]source{}
+	parsed   = map[string]*Scheme{}
+	compiled = map[string]*Transliterator{}
 )
 
 // RegisterConverter makes a named post-processing function available to schemes

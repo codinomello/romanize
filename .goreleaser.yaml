@@ -1,17 +1,19 @@
 version: 2
 project_name: romanize
+
 builds:
   - main: ./cmd/romanize
-    binary: romanize
     env: [CGO_ENABLED=0]
-    goos: [linux, darwin, windows]
     goarch: [amd64, arm64]
+
 archives:
   - formats: [tar.gz]
     format_overrides:
       - goos: windows
         formats: [zip]
+
 checksum:
   name_template: checksums.txt
+
 changelog:
   use: github

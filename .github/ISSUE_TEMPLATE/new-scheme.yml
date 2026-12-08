@@ -1,35 +1,62 @@
-name: 📜 New scheme
-description: Propose a new transliteration standard
-labels: [scheme, help wanted]
+name: "📜 New scheme"
+description: "Propose a transliteration standard."
+title: "[Scheme]: "
+
+labels:
+  - scheme
+  - help wanted
+
 body:
   - type: input
     id: standard
     attributes:
       label: Standard
-      description: Official name and year (e.g. "BGN/PCGN 1947 Russian")
+      description: 'Official name and year, for example "BGN/PCGN 1947 Russian".'
     validations:
       required: true
+
+  - type: input
+    id: script
+    attributes:
+      label: Source script
+      description: "For example, Cyrillic, Greek, Arabic, or Japanese."
+    validations:
+      required: true
+
   - type: input
     id: source
     attributes:
       label: Primary source
-      description: Link to the standard or official table
+      description: "Link to the standard or an official mapping table."
     validations:
       required: true
+
   - type: dropdown
     id: reversible
     attributes:
-      label: Is it reversible (lossless)?
-      options: [Yes, No, Not sure]
+      label: Is it reversible without losing information?
+      options:
+        - "Yes"
+        - "No"
+        - "Not sure"
+    validations:
+      required: true
+
   - type: textarea
     id: examples
     attributes:
       label: Example words
-      description: Input → expected output, ideally from the standard itself
+      description: "Include source text and expected transliteration; standard examples are especially useful."
+      placeholder: |
+        Москва → Moskva
+        Αθήνα → Athina
+    validations:
+      required: true
+
   - type: checkboxes
     id: help
     attributes:
-      label: Can you help?
+      label: How can you help?
       options:
-        - label: I can read this script and review the table
-        - label: I want to implement it myself
+        - label: "I can read this script and review the mapping."
+        - label: "I would like to implement this scheme."
